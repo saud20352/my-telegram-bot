@@ -1,0 +1,3 @@
+aiogram
+replicate
+google-genai
